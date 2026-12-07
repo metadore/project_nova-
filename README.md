@@ -20,6 +20,50 @@ Speech recognition runs locally after the Vosk model has been downloaded.
 Ollama also runs locally once its model has been installed. Initial setup
 requires downloading software and model files.
 
+## Hardware Connections
+
+### ESP32 — LCD, Button and RGB LED
+
+| Component | ESP32 Pin |
+| --- | --- |
+| LCD SDA | GPIO 21 |
+| LCD SCL | GPIO 22 |
+| Button | GPIO 18 |
+| RGB LED Red | GPIO 25 |
+| RGB LED Green | GPIO 26 |
+| RGB LED Blue | GPIO 27 |
+
+Additional wiring:
+
+- LCD VCC → 5V, GND → GND.
+- Button connects between GPIO 18 and GND.
+- RGB LED common GND → ESP32 GND.
+
+### Arduino UNO R4 Minima — Sensors and Servo
+
+| Component | UNO R4 Pin |
+| --- | --- |
+| HC-SR04 TRIG | D5 |
+| HC-SR04 ECHO | D6 |
+| SG90 Servo Signal | D9 |
+
+Additional wiring:
+
+- HC-SR04 VCC → 5V and GND → GND.
+- SG90 signal → D9.
+- SG90 power → external regulated 5V supply.
+- Connect external supply GND to UNO GND.
+- Do not connect the external servo supply's positive terminal to the UNO 5V pin.
+
+### Important
+
+- The ESP32 and UNO R4 are separate controllers.
+- The ESP32 uses 3.3V GPIO logic; its GPIO pins are not 5V tolerant.
+- Verify component voltage requirements before connecting. In particular,
+  ensure the LCD's I2C pull-ups are safe for the ESP32.
+- See the [complete hardware wiring and safety guide](docs/HARDWARE.md) for
+  details.
+
 ## Architecture
 
 ```mermaid
