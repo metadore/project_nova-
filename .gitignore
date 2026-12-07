@@ -1,0 +1,49 @@
+﻿# PlatformIO
+.pio/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Downloaded AI and speech models
+python/vosk-model*/
+models/
+*.onnx
+
+# Runtime data
+logs/
+*.log
+memory.json
+memory_backup.json
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# NOVA private memory and backups
+**/memory*.json
+*.bak
+*.pre_migration.*
+*.pre_memory_upgrade.*
+
+# Python virtual environments
+**/.venv/

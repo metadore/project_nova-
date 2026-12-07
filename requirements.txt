@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pyserial
+pyttsx3
+sounddevice
+numpy
+vosk
+pywin32
