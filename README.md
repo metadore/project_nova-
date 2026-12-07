@@ -1,4 +1,4 @@
-# NOVA MINI//AI
+# NOVA MINI AI
 
 NOVA MINI//AI is an experimental, laptop-hosted AI assistant project connected
 to an ESP32 and an Arduino UNO R4. The Python application runs locally on
